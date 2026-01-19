@@ -1,3 +1,6 @@
+import { gql } from "graphql-tag";
+
+export const typeDefs = gql`
 type Member {
   id: ID!
   name: String!
@@ -68,3 +71,10 @@ enum IssueStatus {
   OVERDUE
   LOST
 }
+
+type Query {
+  members: [Member!]
+  books: [Book!]
+  issues: [Issue!]
+}
+`;
